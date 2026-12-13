@@ -21,3 +21,5 @@ intentional-drift:
     reason: job name eval is a required status check (eval / Eval Validation)
   - path: .github/workflows/harness-verify.yml
     reason: job name harness is a required status check (harness / Verify Harness Consistency)
+  - path: .github/workflows/tests.yml
+    reason: php_glob is narrowed to tests/*-test.php, so PHP fixtures are not run as tests
